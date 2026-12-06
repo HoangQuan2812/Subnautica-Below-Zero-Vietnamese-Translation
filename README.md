@@ -1,4 +1,4 @@
-# Subnautica Below Zero Vietnamese Translation Alpha 0.18
+# Subnautica Below Zero Vietnamese Translation Alpha 0.19
 
 File dịch tiếng Việt cho Subnautica Below Zero
 
@@ -10,7 +10,7 @@ Hiểu được khó khăn đó của những bạn không quá chuyên sâu ti�
 
 #### Hướng dẫn và thông tin
 
-*Đã dịch xong ~90.79% (3541/3900 key) bản dịch (có thể nhiều hơn). Các phần đã có gồm: đa số trong databank; một vài phần PDA log; gần như toàn bộ GUI, UI; toàn bộ công thức chế tạo; một vài hải tiêu đã được dịch;...
+*Đã dịch xong ~91.38% (3564/3900 key) bản dịch (có thể nhiều hơn). Các phần đã có gồm: đa số trong databank; một vài phần PDA log; gần như toàn bộ GUI, UI; toàn bộ công thức chế tạo; một vài hải tiêu đã được dịch;...
 
 *Changelog:
 (12/10/26)(alpha 0.14) update nhỏ do ít thời gian thực hiện
@@ -18,8 +18,9 @@ Hiểu được khó khăn đó của những bạn không quá chuyên sâu ti�
 (18/10/26)(alpha 0.16) thêm nữa về tàu Mercury II!
 (21/20/26)(alpha 0.17) hoàn thành PDA Log về tàu Mercury II rồi và được một vài phần của đoạn đầu game!
 (24&25/10/26)(alpha 0.18) thêm!
+(6/12/26)(alpha 0.19) thêm vài đoạn về Sam & Robin.
 
-*Nếu có lỗi chỗ nào thì báo cáo cho mình nha! Cảm ơn rất nhiều vì đã tin dùng và trải nghiệm bản dịch thuật của mình (‾◡◝)
+*Nếu có lỗi chỗ nào thì báo cáo cho mình nha! Cảm ơn rất nhiều vì đã tin dùng và trải nghiệm bản dịch thuật của mình.
 
 *Tải file Vietnamese_Main.json bằng cách bấm vào tên file đó ở phần như hình
 <img width="1333" height="245" alt="image" src="https://github.com/user-attachments/assets/6e52ccb7-9d84-442b-9f5f-d6a6cedc2e37" />
